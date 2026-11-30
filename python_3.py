@@ -270,11 +270,35 @@ print("Minimum:", min(numbers))
 print("Maximum:", max(numbers))
 """
 
-name = "ashlin"
+"""name = "ashlin"
 print(name.upper())
 print(name.lower())
 print(name.capitalize())
 print(name.title())
-print(name.strip())
+print(name.strip())"""
+
+
+
+"""def my_dec(fun):
+    def wrapper(a,b):
+        if b>0:
+            fun(a,b)
+        else:
+            print("Denominator should be greater than zero")
+    return wrapper      
+
+@my_dec
+def divide(a,b):
+    print(a/b)
+
+divide(23,2)"""
+
+
+
+
+
+
+
+
 
 
