@@ -59,6 +59,39 @@ result=0
 for n in numbers:
     result+=n
 print(result)"""
+"""numbers = [1, 2, 3, 4, 5, 6, 7, 8]
+
+even = [num for num in numbers if num % 2 == 0]
+odd=[num for num in numbers if num % 2 != 0]
+
+print(even)
+print(odd)"""
+from abc import ABC, abstractmethod
+
+class Payment(ABC):
+
+    @abstractmethod
+    def pay(self, amount):
+        pass
 
 
-num=int(input("Enter your number:"))
+class GooglePay(Payment):
+
+    def pay(self, amount):
+        print("Paid using Google Pay:", amount)
+
+
+class CreditCard(Payment):
+
+    def pay(self, amount):
+        print("Paid using Credit Card:", amount)
+
+
+p1 = GooglePay()
+p2 = CreditCard()
+
+p1.pay(1000)
+p2.pay(2000)
+
+
+
